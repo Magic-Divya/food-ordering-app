@@ -1,0 +1,18 @@
+.nav {
+  background: #b30000;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+}
